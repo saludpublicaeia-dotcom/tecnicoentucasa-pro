@@ -1,6 +1,0 @@
-<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>.</title></head><body><script>
-fetch('img/anuncio-girasoles.jpg',{cache:'no-store'}).then(r=>r.blob()).then(b=>{
-  if(window.opener){window.opener.postMessage({adImg:b},'*');document.body.textContent='enviado '+b.size;}
-  else document.body.textContent='sin opener';
-});
-</script></body></html>
